@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Road Safety Game - Safety Games</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/games.css">
+</head>
+<body>
+    <header class="game-header">
+        <div class="container">
+            <a href="index.html" class="back-btn">
+                <span class="en">Back to Home</span>
+                <span class="ar">العودة للرئيسية</span>
+            </a>
+            <div class="language-switch">
+                <button class="lang-btn" data-lang="en">English</button>
+                <button class="lang-btn" data-lang="ar">العربية</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="game-content">
+        <div class="container">
+            <h1 class="game-title">
+                <span class="en">Road Safety Game</span>
+                <span class="ar">لعبة سلامة الطرق</span>
+            </h1>
+
+            <div class="game-instructions">
+                <h2>
+                    <span class="en">How to Play</span>
+                    <span class="ar">كيفية اللعب</span>
+                </h2>
+                <p>
+                    <span class="en">In this game, you will be presented with different road safety scenarios. Choose the safest action for each scenario. Your score will be calculated based on your choices.</span>
+                    <span class="ar">في هذه اللعبة، ستواجه سيناريوهات مختلفة لسلامة الطرق. اختر الإجراء الأكثر أمانًا لكل سيناريو. سيتم احتساب درجاتك بناءً على اختياراتك.</span>
+                </p>
+                <button id="start-game" class="btn">
+                    <span class="en">Start Game</span>
+                    <span class="ar">ابدأ اللعبة</span>
+                </button>
+            </div>
+
+            <div class="game-area" style="display: none;">
+                <div class="scenario-image"></div>
+                <div class="scenario-content">
+                    <h2 id="scenario-title"></h2>
+                    <p id="scenario-description"></p>
+                    <div id="options-list" class="options"></div>
+                </div>
+                <div class="feedback" style="display: none;">
+                    <h3 id="feedback-title"></h3>
+                    <p id="feedback-text"></p>
+                    <button id="next-btn" class="btn">
+                        <span class="en">Next</span>
+                        <span class="ar">التالي</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="game-results" style="display: none;">
+                <h2>
+                    <span class="en">Your Results</span>
+                    <span class="ar">نتائجك</span>
+                </h2>
+                <p>
+                    <span class="en">Your score:</span>
+                    <span class="ar">نتيجتك:</span>
+                    <span id="final-score"></span>
+                </p>
+                <p id="score-message"></p>
+                <div class="safety-tips">
+                    <h3>
+                        <span class="en">Road Safety Tips</span>
+                        <span class="ar">نصائح سلامة الطرق</span>
+                    </h3>
+                    <ul>
+                        <li>
+                            <span class="en">Always look both ways before crossing the street.</span>
+                            <span class="ar">انظر دائمًا في كلا الاتجاهين قبل عبور الشارع.</span>
+                        </li>
+                        <li>
+                            <span class="en">Use pedestrian crossings whenever available.</span>
+                            <span class="ar">استخدم معابر المشاة عندما تكون متاحة.</span>
+                        </li>
+                        <li>
+                            <span class="en">Always wear a helmet when riding a bicycle.</span>
+                            <span class="ar">ارتدِ دائمًا خوذة عند ركوب الدراجة.</span>
+                        </li>
+                        <li>
+                            <span class="en">Never play near roads or in parking lots.</span>
+                            <span class="ar">لا تلعب أبدًا بالقرب من الطرق أو في مواقف السيارات.</span>
+                        </li>
+                        <li>
+                            <span class="en">Always wear a seatbelt in vehicles.</span>
+                            <span class="ar">ارتدِ دائمًا حزام الأمان في المركبات.</span>
+                        </li>
+                    </ul>
+                </div>
+                <button id="restart-game" class="btn">
+                    <span class="en">Play Again</span>
+                    <span class="ar">العب مرة أخرى</span>
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="game-footer">
+        <div class="container">
+            <p>
+                <span class="en">&copy; 2023 Safety Games - Educational Project</span>
+                <span class="ar">© 2023 ألعاب السلامة - مشروع تعليمي</span>
+            </p>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/road-safety.js"></script>
+</body>
+</html>
